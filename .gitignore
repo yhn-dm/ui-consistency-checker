@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.pem
+phases/
+phases_fp/
+PLAN_*.md
+ANALYSE_*.md
+VERIFICATION_*.md
+CWS_*.md

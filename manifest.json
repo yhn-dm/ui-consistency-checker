@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "UI Consistency Checker",
+  "version": "0.1.0",
+  "description": "Detects style inconsistencies (color, size, etc.) between similar elements on the page.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "UI Consistency Checker"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content/overlay.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

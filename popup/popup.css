@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  padding: 0.75rem;
+  min-width: 320px;
+  max-width: 420px;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.status {
+  margin: 0 0 0.75rem 0;
+  padding: 0.35rem 0;
+  color: #555;
+}
+
+.status.error {
+  color: #c0392b;
+}
+
+.actions {
+  margin-bottom: 0.75rem;
+}
+
+.actions.secondary {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.75rem;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  background: #ecf0f1;
+}
+
+button:hover:not(:disabled) {
+  background: #dfe6e9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#btn-scan {
+  background: #3498db;
+  color: #fff;
+  border-color: #2980b9;
+}
+
+#btn-scan:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.issues-container {
+  margin-top: 0.5rem;
+}
+
+.issues-container.hidden {
+  display: none;
+}
+
+.issues-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.issues-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 220px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+.issues-list li {
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #eee;
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.issues-list li:last-child {
+  border-bottom: none;
+}
+
+.issues-list .selector {
+  display: inline-block;
+  max-width: 100%;
+  color: #7f8c8d;
+}
+
+.issues-list .property {
+  font-weight: 600;
+  color: #e67e22;
+}
+
+.issues-list .value {
+  color: #c0392b;
+}
+
+.issues-list .group-value {
+  color: #27ae60;
+}

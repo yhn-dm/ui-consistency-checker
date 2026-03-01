@@ -1,0 +1,5 @@
+.consistency-issue {
+  outline: 2px solid #e67e22 !important;
+  outline-offset: 2px;
+  background-color: rgba(230, 126, 34, 0.12) !important;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Consistency Checker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>UI Consistency Checker</h1>
+  </header>
+  <main>
+    <p id="status" class="status">Open a web page then run the scan.</p>
+    <div class="actions">
+      <button id="btn-scan" type="button">Run scan</button>
+    </div>
+    <div id="issues-container" class="issues-container hidden">
+      <h2 id="issues-title" class="issues-title"></h2>
+      <ul id="issues-list" class="issues-list"></ul>
+      <div class="actions secondary">
+        <button id="btn-highlight" type="button">Show on page</button>
+        <button id="btn-export-json" type="button">Export JSON</button>
+        <button id="btn-export-csv" type="button">Export CSV</button>
+      </div>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
